@@ -144,11 +144,11 @@ El número máximo de reintentos que se realizarán en caso de **[!UICONTROL Err
 
 También puede anular la cuarentena de una dirección manualmente.  Para quitar manualmente una dirección de la lista de cuarentena, puede quitarla de la lista de cuarentena o cambiar su estado a **[!UICONTROL Valid]**.
 
-* Seleccione la dirección de la lista **[!UICONTROL Administration > Channels > Quarantines > Addresses]** y seleccione **[!UICONTROL Delete element]**.
+* Select la dirección de la lista **[!UICONTROL Administration > Channels > Quarantines > Addresses]** y seleccione **[!UICONTROL Delete element]**.
 
   ![](assets/quarantine-delete-address.png)
 
-* Seleccione una dirección y cambie su **[!UICONTROL Status]** a **[!UICONTROL Valid]**.
+* Select una dirección y cambie su **[!UICONTROL Status]** a **[!UICONTROL Valid]**.
 
   ![](assets/quarantine-valid-status.png)
 

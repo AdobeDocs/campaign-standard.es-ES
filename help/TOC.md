@@ -6,12 +6,10 @@ title: Guía de Campaign Standard
 breadcrumb-title: Documentación de Campaign Standard
 nudge: true
 source-git-commit: 9e0971771221cdddebc96321268620557064b955
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1802'
 ht-degree: 100%
-
 ---
-
 # Documentación de Adobe Campaign Standard {#using}
 
 + [Documentación de Campaign Standard](campaign-standard-home.md)
@@ -181,7 +179,7 @@ ht-degree: 100%
     + [Seguimiento de mensajes](sending/using/tracking-messages.md)
     + [Archivado con CCO de correo electrónico](sending/using/archiving.md)
   + Monitorización de mensajes {#monitoring-messages}
-    + [Seguimiento de una entrega](sending/using/monitoring-a-delivery.md)
+    + [Monitorización de una entrega](sending/using/monitoring-a-delivery.md)
     + [Recepción de alertas cuando se produzcan errores](sending/using/receiving-alerts-when-failures-happen.md)
     + [Comprensión de los errores de entrega](sending/using/understanding-delivery-failures.md)
     + [Comprensión de la gestión de la cuarentena](sending/using/understanding-quarantine-management.md)
@@ -287,7 +285,7 @@ ht-degree: 100%
     + [Acerca de la ejecución del flujo de trabajo](automating/using/about-workflow-execution.md)
     + [Ciclo de vida del flujo de trabajo](automating/using/workflow-life-cycle.md)
     + [Comandos de ejecución](automating/using/execution-commands.md)
-    + [Control de la ejecución del flujo de trabajo](automating/using/monitoring-workflow-execution.md)
+    + [Monitorización de la ejecución del flujo de trabajo](automating/using/monitoring-workflow-execution.md)
     + [Administración de opciones de ejecución](automating/using/managing-execution-options.md)
     + [Administración de propiedades de actividades](automating/using/activity-properties.md)
     + [Ejecución superpuesta de flujos de trabajo programados](automating/using/scheduled-workflows-execution.md)
@@ -387,7 +385,7 @@ ht-degree: 100%
   + Acerca de los recursos personalizados {#about-custom-resources}
     + [Conceptos del modelo de datos](developing/using/data-model-concepts.md)
     + [Estados de recursos](developing/using/resource-statuses.md)
-    + [Control de cambios en el modelo de datos](developing/using/monitoring-data-model-changes.md)
+    + [Monitorización de cambios en el modelo de datos](developing/using/monitoring-data-model-changes.md)
     + [Prácticas recomendadas del modelo de datos](developing/using/data-model-best-practices.md)
   + Adición o ampliación de un recurso {#adding-or-extending-a-resource}
     + [Pasos clave para añadir un recurso](developing/using/key-steps-to-add-a-resource.md)
